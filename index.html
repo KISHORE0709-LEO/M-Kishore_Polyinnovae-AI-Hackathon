@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>M. Kishore | Polymath Builder & Systems Architect</title>
-  <meta name="description" content="Official personal website of M. Kishore – Technically strong, curious, creative, human-centered builder who grows like a polymath." />
-  
+  <meta name="description"
+    content="Official personal website of M. Kishore – Technically strong, curious, creative, human-centered builder who grows like a polymath." />
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <!-- Feather / Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -39,7 +41,9 @@
     }
   </script>
 </head>
-<body class="bg-[#070a12] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-300 min-h-screen relative">
+
+<body
+  class="bg-[#070a12] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-300 min-h-screen relative">
 
   <!-- Canvas Particle Background -->
   <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -52,16 +56,19 @@
   <!-- Floating Navigation Bar -->
   <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 py-5 bg-transparent">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-      
+
       <!-- Brand -->
       <a href="#identity" class="flex items-center gap-3 group">
-        <div class="relative w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 p-[1px] shadow-lg shadow-sky-500/20 group-hover:shadow-sky-500/40 transition-all">
-          <div class="w-full h-full bg-[#070a12] rounded-[7px] flex items-center justify-center font-heading font-bold text-sky-400 text-sm">
+        <div
+          class="relative w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 p-[1px] shadow-lg shadow-sky-500/20 group-hover:shadow-sky-500/40 transition-all">
+          <div
+            class="w-full h-full bg-[#070a12] rounded-[7px] flex items-center justify-center font-heading font-bold text-sky-400 text-sm">
             MK
           </div>
         </div>
         <div>
-          <span class="font-heading font-bold text-base tracking-tight text-white group-hover:text-sky-400 transition-colors flex items-center gap-1.5">
+          <span
+            class="font-heading font-bold text-base tracking-tight text-white group-hover:text-sky-400 transition-colors flex items-center gap-1.5">
             M. Kishore
             <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
           </span>
@@ -72,59 +79,76 @@
       </a>
 
       <!-- Desktop Nav Links -->
-      <nav class="hidden md:flex items-center gap-1 bg-[#0d1424]/80 border border-slate-800/80 rounded-full px-3 py-1.5 backdrop-blur-md shadow-inner">
-        <a href="#identity" class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-sky-300 bg-sky-500/10 border border-sky-500/30">
+      <nav
+        class="hidden md:flex items-center gap-1 bg-[#0d1424]/80 border border-slate-800/80 rounded-full px-3 py-1.5 backdrop-blur-md shadow-inner">
+        <a href="#identity"
+          class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-sky-300 bg-sky-500/10 border border-sky-500/30">
           <i data-lucide="user" class="w-3.5 h-3.5 text-sky-400"></i> Identity
         </a>
-        <a href="#video" class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
+        <a href="#video"
+          class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
           <i data-lucide="video" class="w-3.5 h-3.5"></i> Video Intro
         </a>
-        <a href="#polymath" class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
+        <a href="#polymath"
+          class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
           <i data-lucide="compass" class="w-3.5 h-3.5"></i> Polymath Mindset
         </a>
-        <a href="#projects" class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
+        <a href="#projects"
+          class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
           <i data-lucide="code" class="w-3.5 h-3.5"></i> Builds & Experience
         </a>
-        <a href="#resume" class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
+        <a href="#resume"
+          class="nav-link flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-slate-200 hover:bg-slate-800/50">
           <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Resume
         </a>
       </nav>
 
       <!-- CTA Button -->
       <div class="hidden sm:flex items-center gap-3">
-        <button onclick="toggleContactModal(true)" class="relative group overflow-hidden rounded-full p-[1px] focus:outline-none">
-          <span class="absolute inset-0 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500 rounded-full group-hover:opacity-90 transition-opacity"></span>
-          <span class="relative flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#070a12] text-xs font-medium text-slate-100 group-hover:bg-transparent group-hover:text-white transition-all">
+        <button onclick="toggleContactModal(true)"
+          class="relative group overflow-hidden rounded-full p-[1px] focus:outline-none">
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500 rounded-full group-hover:opacity-90 transition-opacity"></span>
+          <span
+            class="relative flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#070a12] text-xs font-medium text-slate-100 group-hover:bg-transparent group-hover:text-white transition-all">
             <i data-lucide="send" class="w-3.5 h-3.5 text-sky-400 group-hover:text-white"></i> Connect
           </span>
         </button>
       </div>
 
       <!-- Mobile Menu Button -->
-      <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg bg-slate-800/50 border border-slate-700/50 text-slate-300">
+      <button onclick="toggleMobileMenu()"
+        class="md:hidden p-2 rounded-lg bg-slate-800/50 border border-slate-700/50 text-slate-300">
         <i data-lucide="menu" class="w-5 h-5"></i>
       </button>
     </div>
 
     <!-- Mobile Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden mt-2 mx-4 bg-[#0d1424] border border-slate-800 rounded-2xl p-4 shadow-2xl backdrop-blur-xl">
+    <div id="mobile-menu"
+      class="hidden md:hidden mt-2 mx-4 bg-[#0d1424] border border-slate-800 rounded-2xl p-4 shadow-2xl backdrop-blur-xl">
       <div class="flex flex-col gap-2">
-        <a href="#identity" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-sky-400 bg-sky-500/10">
+        <a href="#identity" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-sky-400 bg-sky-500/10">
           <i data-lucide="user" class="w-4 h-4 text-sky-400"></i> Identity
         </a>
-        <a href="#video" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
+        <a href="#video" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
           <i data-lucide="video" class="w-4 h-4 text-sky-400"></i> 1-Min Video Intro
         </a>
-        <a href="#polymath" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
+        <a href="#polymath" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
           <i data-lucide="compass" class="w-4 h-4 text-emerald-400"></i> 100-Word Mindset
         </a>
-        <a href="#projects" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
+        <a href="#projects" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
           <i data-lucide="code" class="w-4 h-4 text-teal-400"></i> Builds & Work
         </a>
-        <a href="#resume" onclick="toggleMobileMenu()" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
+        <a href="#resume" onclick="toggleMobileMenu()"
+          class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:bg-slate-800/50">
           <i data-lucide="file-text" class="w-4 h-4 text-sky-400"></i> Resume PDF
         </a>
-        <button onclick="toggleMobileMenu(); toggleContactModal(true);" class="w-full mt-2 flex items-center justify-center gap-2 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-lg">
+        <button onclick="toggleMobileMenu(); toggleContactModal(true);"
+          class="w-full mt-2 flex items-center justify-center gap-2 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-lg">
           <i data-lucide="send" class="w-4 h-4"></i> Connect With Me
         </button>
       </div>
@@ -137,12 +161,14 @@
     <!-- HERO SECTION -->
     <section id="identity" class="pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <!-- Status Badge -->
         <div class="flex justify-center mb-8">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-sky-500/30 text-sky-400 text-xs font-mono backdrop-blur-md shadow-lg shadow-sky-950/40">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-sky-500/30 text-sky-400 text-xs font-mono backdrop-blur-md shadow-lg shadow-sky-950/40">
             <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span
+                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
             </span>
             <span>Building Next-Gen AI & Human-Centered Systems</span>
@@ -150,26 +176,30 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
+
           <!-- Photo Column -->
           <div class="lg:col-span-5 flex flex-col items-center justify-center">
             <div class="relative group">
               <!-- Glow Aura -->
-              <div class="absolute -inset-4 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500 rounded-3xl opacity-40 group-hover:opacity-75 blur-xl transition-all duration-500"></div>
-              
-              <div class="relative p-1.5 rounded-3xl bg-gradient-to-b from-sky-500/40 via-slate-800 to-emerald-600/40 border border-slate-700/60 shadow-2xl">
+              <div
+                class="absolute -inset-4 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500 rounded-3xl opacity-40 group-hover:opacity-75 blur-xl transition-all duration-500">
+              </div>
+
+              <div
+                class="relative p-1.5 rounded-3xl bg-gradient-to-b from-sky-500/40 via-slate-800 to-emerald-600/40 border border-slate-700/60 shadow-2xl">
                 <!-- User Photo -->
-                <div class="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-[22px] overflow-hidden bg-slate-950 border border-slate-800">
-                  <img
-                    src="assets/M_KISHORE.png"
-                    alt="M. Kishore - Polymath Builder"
+                <div
+                  class="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-[22px] overflow-hidden bg-slate-950 border border-slate-800">
+                  <img src="assets/M_KISHORE.png" alt="M. Kishore - Polymath Builder"
                     class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                    onerror="this.onerror=null; this.src='assets/photo.jpg';"
-                  />
-                  <div class="absolute inset-0 bg-gradient-to-t from-[#070a12] via-transparent to-transparent opacity-50"></div>
-                  
+                    onerror="this.onerror=null; this.src='assets/photo.jpg';" />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#070a12] via-transparent to-transparent opacity-50">
+                  </div>
+
                   <!-- Cyber Badge overlay -->
-                  <div class="absolute bottom-3 left-3 right-3 p-2.5 rounded-xl bg-[#070a12]/90 border border-sky-500/30 backdrop-blur-md flex items-center justify-between text-xs font-mono">
+                  <div
+                    class="absolute bottom-3 left-3 right-3 p-2.5 rounded-xl bg-[#070a12]/90 border border-sky-500/30 backdrop-blur-md flex items-center justify-between text-xs font-mono">
                     <span class="text-sky-400 flex items-center gap-1.5">
                       <i data-lucide="terminal" class="w-3.5 h-3.5"></i> M. Kishore
                     </span>
@@ -198,31 +228,38 @@
 
           <!-- Hero Text -->
           <div class="lg:col-span-7 flex flex-col text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 text-xs font-mono text-sky-400 uppercase tracking-widest mb-3 justify-center lg:justify-start">
+            <div
+              class="inline-flex items-center gap-2 text-xs font-mono text-sky-400 uppercase tracking-widest mb-3 justify-center lg:justify-start">
               <span>// Digital Identity Matrix</span>
               <span class="w-8 h-[1px] bg-sky-500/50"></span>
             </div>
 
-            <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white mb-6 leading-tight">
+            <h1
+              class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white mb-6 leading-tight">
               Architecting Systems with <br class="hidden sm:inline" />
               <span class="text-gradient-cyan">Polymathic Curiosity</span>
             </h1>
 
             <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mb-8 mx-auto lg:mx-0 font-normal">
-              Hi, I’m <strong class="text-white font-semibold">M. Kishore</strong>. I am a technically strong, curious, creative, and human-centered builder. I bridge artificial intelligence, full-stack software architecture, cloud platforms, and user psychology to build products that empower humans.
+              Hi, I’m <strong class="text-white font-semibold">M. Kishore</strong>. I am a technically strong, curious,
+              creative, and human-centered builder. I bridge artificial intelligence, full-stack software architecture,
+              cloud platforms, and user psychology to build products that empower humans.
             </p>
 
             <!-- Action CTAs -->
             <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10">
-              <a href="#video" class="flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-xl shadow-sky-500/25 hover:shadow-sky-500/40 hover:scale-[1.02] transition-all">
+              <a href="#video"
+                class="flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-xl shadow-sky-500/25 hover:shadow-sky-500/40 hover:scale-[1.02] transition-all">
                 <i data-lucide="play" class="w-4 h-4 fill-white"></i> Watch Intro Video (1 Min)
               </a>
 
-              <a href="#resume" class="flex items-center gap-2.5 px-6 py-3 rounded-xl bg-slate-900 border border-slate-700/80 text-slate-200 hover:text-sky-400 hover:border-sky-500/50 font-medium text-sm transition-all">
+              <a href="#resume"
+                class="flex items-center gap-2.5 px-6 py-3 rounded-xl bg-slate-900 border border-slate-700/80 text-slate-200 hover:text-sky-400 hover:border-sky-500/50 font-medium text-sm transition-all">
                 <i data-lucide="file-text" class="w-4 h-4 text-sky-400"></i> View Resume
               </a>
 
-              <a href="#polymath" class="flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-950/60 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/10 font-medium text-sm transition-all">
+              <a href="#polymath"
+                class="flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-950/60 border border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/10 font-medium text-sm transition-all">
                 <i data-lucide="compass" class="w-4 h-4 text-emerald-400"></i> 100-Word Mindset
               </a>
             </div>
@@ -253,9 +290,10 @@
     <!-- INTRO VIDEO SECTION -->
     <section id="video" class="py-20 relative overflow-hidden bg-slate-950/60 border-y border-slate-800/80">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         <div class="text-center max-w-2xl mx-auto mb-12">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-mono mb-4">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-mono mb-4">
             <i data-lucide="video" class="w-3.5 h-3.5"></i>
             <span>1-Minute Introduction</span>
           </div>
@@ -268,10 +306,12 @@
         </div>
 
         <!-- Video Player Card -->
-        <div class="relative group rounded-3xl overflow-hidden glass-card border border-slate-700/60 shadow-2xl max-w-4xl mx-auto">
-          
+        <div
+          class="relative group rounded-3xl overflow-hidden glass-card border border-slate-700/60 shadow-2xl max-w-4xl mx-auto">
+
           <!-- Top Bar -->
-          <div class="px-5 py-3 bg-[#090e1a] border-b border-slate-800 flex items-center justify-between font-mono text-xs text-slate-400">
+          <div
+            class="px-5 py-3 bg-[#090e1a] border-b border-slate-800 flex items-center justify-between font-mono text-xs text-slate-400">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
               <span class="text-slate-200 font-medium">WIN_20260814_19_55_38_Pro.mp4</span>
@@ -284,46 +324,50 @@
 
           <!-- Video Element -->
           <div class="relative aspect-video bg-black flex items-center justify-center overflow-hidden">
-            <video
-              id="intro-video"
-              playsinline
-              poster="assets/M_KISHORE.png"
-              class="w-full h-full object-cover"
-            >
+            <video id="intro-video" playsinline poster="assets/M_KISHORE.png" class="w-full h-full object-cover">
               <source src="assets/WIN_20260814_19_55_38_Pro.mp4" type="video/mp4" />
               <source src="assets/intro.mp4" type="video/mp4" />
               <source src="public/assets/WIN_20260814_19_55_38_Pro.mp4" type="video/mp4" />
             </video>
 
             <!-- Play Overlay -->
-            <div id="video-play-overlay" onclick="toggleVideoPlay()" class="absolute inset-0 bg-slate-950/50 backdrop-blur-[2px] flex flex-col items-center justify-center gap-4 cursor-pointer transition-opacity">
-              <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-tr from-sky-500 to-emerald-600 p-[2px] shadow-2xl shadow-sky-500/40 hover:scale-110 transition-transform">
+            <div id="video-play-overlay" onclick="toggleVideoPlay()"
+              class="absolute inset-0 bg-slate-950/50 backdrop-blur-[2px] flex flex-col items-center justify-center gap-4 cursor-pointer transition-opacity">
+              <div
+                class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-tr from-sky-500 to-emerald-600 p-[2px] shadow-2xl shadow-sky-500/40 hover:scale-110 transition-transform">
                 <div class="w-full h-full bg-[#070a12]/90 rounded-full flex items-center justify-center">
                   <i data-lucide="play" class="w-8 h-8 sm:w-10 sm:h-10 text-sky-400 fill-sky-400 ml-1"></i>
                 </div>
               </div>
-              <span class="text-xs font-mono text-sky-300 tracking-wider uppercase bg-slate-900/90 px-4 py-1.5 rounded-full border border-sky-500/30">
+              <span
+                class="text-xs font-mono text-sky-300 tracking-wider uppercase bg-slate-900/90 px-4 py-1.5 rounded-full border border-sky-500/30">
                 Click to play intro video
               </span>
             </div>
 
             <!-- Custom Controls Bar -->
-            <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/90 via-black/60 to-transparent">
-              <div id="video-progress-container" onclick="seekVideo(event)" class="w-full h-1.5 bg-slate-800 rounded-full mb-3 cursor-pointer relative overflow-hidden">
-                <div id="video-progress-bar" class="h-full bg-gradient-to-r from-sky-400 to-emerald-500 rounded-full w-0"></div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/90 via-black/60 to-transparent">
+              <div id="video-progress-container" onclick="seekVideo(event)"
+                class="w-full h-1.5 bg-slate-800 rounded-full mb-3 cursor-pointer relative overflow-hidden">
+                <div id="video-progress-bar"
+                  class="h-full bg-gradient-to-r from-sky-400 to-emerald-500 rounded-full w-0"></div>
               </div>
 
               <div class="flex items-center justify-between text-slate-200">
                 <div class="flex items-center gap-3">
-                  <button onclick="toggleVideoPlay()" class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-sky-400">
+                  <button onclick="toggleVideoPlay()"
+                    class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-sky-400">
                     <i id="play-icon" data-lucide="play" class="w-4 h-4 fill-sky-400"></i>
                   </button>
-                  <button onclick="toggleVideoMute()" class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+                  <button onclick="toggleVideoMute()"
+                    class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300">
                     <i id="mute-icon" data-lucide="volume-2" class="w-4 h-4"></i>
                   </button>
                   <span class="text-xs font-mono text-slate-400 hidden sm:inline">M. Kishore • Polymath Builder</span>
                 </div>
-                <button onclick="toggleVideoFullscreen()" class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300">
+                <button onclick="toggleVideoFullscreen()"
+                  class="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300">
                   <i data-lucide="maximize" class="w-4 h-4"></i>
                 </button>
               </div>
@@ -332,7 +376,8 @@
           </div>
 
           <!-- Video Metadata -->
-          <div class="p-4 bg-[#070a12] border-t border-slate-800 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
+          <div
+            class="p-4 bg-[#070a12] border-t border-slate-800 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
             <span class="flex items-center gap-1.5 text-sky-400 font-medium">
               <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400"></i> Authentic Video Content
             </span>
@@ -347,24 +392,29 @@
     <!-- 100-WORD POLYMATH ANSWER SECTION -->
     <section id="polymath" class="py-24 relative overflow-hidden">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         <div class="text-center max-w-3xl mx-auto mb-12">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono mb-4">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono mb-4">
             <i data-lucide="compass" class="w-3.5 h-3.5 text-emerald-400"></i>
             <span>The Builder Philosophy</span>
           </div>
-          <h2 class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4 leading-tight">
+          <h2
+            class="font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4 leading-tight">
             “What makes you want to <br />
             <span class="text-gradient-purple">build like a polymath?</span>”
           </h2>
           <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
-            A precise 100-word statement defining my approach to engineering, human empathy, and multi-disciplinary synthesis.
+            A precise 100-word statement defining my approach to engineering, human empathy, and multi-disciplinary
+            synthesis.
           </p>
         </div>
 
         <!-- Statement Card -->
-        <div class="relative group rounded-3xl overflow-hidden glass-card border border-sky-500/30 shadow-2xl p-6 sm:p-10 md:p-12">
-          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500"></div>
+        <div
+          class="relative group rounded-3xl overflow-hidden glass-card border border-sky-500/30 shadow-2xl p-6 sm:p-10 md:p-12">
+          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-500">
+          </div>
 
           <!-- Header -->
           <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-800 mb-8">
@@ -380,13 +430,16 @@
 
             <!-- Word Counter & Editor Buttons -->
             <div class="flex items-center gap-3">
-              <div id="word-count-badge" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl font-mono text-xs font-semibold bg-emerald-500/10 border border-emerald-500/40 text-emerald-300 shadow-sm shadow-emerald-500/20">
+              <div id="word-count-badge"
+                class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl font-mono text-xs font-semibold bg-emerald-500/10 border border-emerald-500/40 text-emerald-300 shadow-sm shadow-emerald-500/20">
                 <i data-lucide="hash" class="w-3.5 h-3.5"></i>
                 <span id="word-count-val">100 / 100 Words</span>
-                <span class="ml-1 text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/30 text-emerald-200 font-bold">EXACT</span>
+                <span
+                  class="ml-1 text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/30 text-emerald-200 font-bold">EXACT</span>
               </div>
 
-              <button onclick="togglePolymathEditor()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition-colors">
+              <button onclick="togglePolymathEditor()"
+                class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition-colors">
                 <i data-lucide="edit-3" class="w-3.5 h-3.5 text-sky-400"></i>
                 <span id="editor-btn-text">Customize Answer</span>
               </button>
@@ -395,22 +448,29 @@
 
           <!-- Answer Body -->
           <div id="polymath-view-mode">
-            <p id="polymath-statement-text" class="font-body text-lg sm:text-xl md:text-2xl text-slate-200 leading-relaxed sm:leading-loose font-normal tracking-wide italic">
-              “To build like a polymath is to refuse arbitrary boundaries between <strong class="text-sky-400 not-italic font-semibold">disciplines, technology, and human experience</strong>. Modern challenges are rarely isolated to single domains; they span <strong class="text-emerald-400 not-italic font-semibold">artificial intelligence, system architecture, human psychology, and creative expression</strong>. By blending deep engineering rigor with genuine empathy, I uncover non-obvious connections that narrow specialization misses. Synthesizing diverse perspectives allows me to architect <strong class="text-teal-400 not-italic font-semibold">scalable, intuitive solutions</strong> that resonate deeply. Curiosity fuels my continuous evolution, pushing me to master emerging tools, question default assumptions, and design systems that empower people. Building across disciplines is not just a strategy; it is my core philosophy for impactful creation.”
+            <p id="polymath-statement-text"
+              class="font-body text-lg sm:text-xl md:text-2xl text-slate-200 leading-relaxed sm:leading-loose font-normal tracking-wide italic">
+              “To build like a polymath is to refuse arbitrary boundaries between <strong
+                class="text-sky-400 not-italic font-semibold">disciplines, technology, and human experience</strong>.
+              Modern challenges are rarely isolated to single domains; they span <strong
+                class="text-emerald-400 not-italic font-semibold">artificial intelligence, system architecture, human
+                psychology, and creative expression</strong>. By blending deep engineering rigor with genuine empathy, I
+              uncover non-obvious connections that narrow specialization misses. Synthesizing diverse perspectives
+              allows me to architect <strong class="text-teal-400 not-italic font-semibold">scalable, intuitive
+                solutions</strong> that resonate deeply. Curiosity fuels my continuous evolution, pushing me to master
+              emerging tools, question default assumptions, and design systems that empower people. Building across
+              disciplines is not just a strategy; it is my core philosophy for impactful creation.”
             </p>
           </div>
 
           <!-- Edit Mode Container -->
           <div id="polymath-edit-mode" class="hidden space-y-4">
-            <textarea
-              id="polymath-textarea"
-              rows="6"
-              oninput="updateWordCounter()"
-              class="w-full p-4 rounded-2xl bg-slate-950 border border-sky-500/40 text-slate-100 font-body text-base leading-relaxed focus:outline-none focus:border-sky-400"
-            ></textarea>
+            <textarea id="polymath-textarea" rows="6" oninput="updateWordCounter()"
+              class="w-full p-4 rounded-2xl bg-slate-950 border border-sky-500/40 text-slate-100 font-body text-base leading-relaxed focus:outline-none focus:border-sky-400"></textarea>
             <div class="flex items-center justify-between text-xs font-mono text-slate-400">
               <span>Edit your statement in real-time. Target is exactly 100 words.</span>
-              <button onclick="resetDefaultPolymathAnswer()" class="text-sky-400 hover:underline">Reset to Original (100 Words)</button>
+              <button onclick="resetDefaultPolymathAnswer()" class="text-sky-400 hover:underline">Reset to Original (100
+                Words)</button>
             </div>
           </div>
 
@@ -455,9 +515,10 @@
     <!-- FEATURED BUILDS & WORK EXPERIENCE SECTION -->
     <section id="projects" class="py-24 relative overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300 text-xs font-mono mb-4">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300 text-xs font-mono mb-4">
             <i data-lucide="code" class="w-3.5 h-3.5"></i>
             <span>Engineering Portfolio</span>
           </div>
@@ -465,7 +526,8 @@
             What I <span class="text-gradient-purple">Build & Architect</span>
           </h2>
           <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
-            Tangible proof of technical execution across artificial intelligence, cloud architectures, computer vision, and industrial research.
+            Tangible proof of technical execution across artificial intelligence, cloud architectures, computer vision,
+            and industrial research.
           </p>
         </div>
 
@@ -479,67 +541,94 @@
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
+
             <!-- Unisys Experience -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 to-emerald-500"></div>
-              
+
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <span class="text-xs font-mono text-sky-400 font-bold uppercase tracking-wider">Research Intern</span>
-                <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Jan 2026 – Jul 2026</span>
+                <span
+                  class="text-[11px] font-mono px-3 py-1 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Jan
+                  2026 – Jul 2026</span>
               </div>
 
-              <h4 class="font-heading text-xl font-bold text-white group-hover:text-sky-300 transition-colors mb-1">Unisys</h4>
+              <h4 class="font-heading text-xl font-bold text-white group-hover:text-sky-300 transition-colors mb-1">
+                Unisys</h4>
               <p class="text-xs text-slate-400 font-mono mb-4">Static Analysis & COBOL85 SonarQube Engine</p>
 
               <ul class="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
                 <li class="flex items-start gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-sky-400 mt-2 shrink-0"></span>
-                  <span>Developed and enhanced a Java-based SonarQube plugin for COBOL85, implementing grammar parsing, AST generation, and static code analysis features for automated code quality assessment.</span>
+                  <span>Developed and enhanced a Java-based SonarQube plugin for COBOL85, implementing grammar parsing,
+                    AST generation, and static code analysis features for automated code quality assessment.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 shrink-0"></span>
-                  <span>Designed, tested, and validated 21 custom static analysis rules across 36+ COBOL programs, achieving a 114/114 passing test suite using SonarQube APIs, Maven, JUnit, Git, and Azure Repos.</span>
+                  <span>Designed, tested, and validated 21 custom static analysis rules across 36+ COBOL programs,
+                    achieving a 114/114 passing test suite using SonarQube APIs, Maven, JUnit, Git, and Azure
+                    Repos.</span>
                 </li>
               </ul>
 
               <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-800/80">
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Java</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">SonarQube</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">COBOL85 AST</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">JUnit</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Azure Repos</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Java</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">SonarQube</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">COBOL85
+                  AST</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">JUnit</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Azure
+                  Repos</span>
               </div>
             </div>
 
             <!-- Plasmid Experience -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-teal-500"></div>
-              
+
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <span class="text-xs font-mono text-emerald-400 font-bold uppercase tracking-wider">AI/ML Intern</span>
-                <span class="text-[11px] font-mono px-3 py-1 rounded-full bg-slate-800 text-teal-300 border border-slate-700">Sept 2024 – Nov 2024</span>
+                <span
+                  class="text-[11px] font-mono px-3 py-1 rounded-full bg-slate-800 text-teal-300 border border-slate-700">Sept
+                  2024 – Nov 2024</span>
               </div>
 
-              <h4 class="font-heading text-xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-1">Plasmid</h4>
+              <h4 class="font-heading text-xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-1">
+                Plasmid</h4>
               <p class="text-xs text-slate-400 font-mono mb-4">Machine Learning & NLP Predictive Engineering</p>
 
               <ul class="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
                 <li class="flex items-start gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 shrink-0"></span>
-                  <span>Built end-to-end machine learning workflows using Python, Pandas, and NumPy, covering data preprocessing, feature engineering, model training, and evaluation across structured datasets.</span>
+                  <span>Built end-to-end machine learning workflows using Python, Pandas, and NumPy, covering data
+                    preprocessing, feature engineering, model training, and evaluation across structured
+                    datasets.</span>
                 </li>
                 <li class="flex items-start gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-teal-400 mt-2 shrink-0"></span>
-                  <span>Applied mathematical methods, hyperparameter tuning, and performance analysis to optimize NLP-based text classification models for high predictive accuracy.</span>
+                  <span>Applied mathematical methods, hyperparameter tuning, and performance analysis to optimize
+                    NLP-based text classification models for high predictive accuracy.</span>
                 </li>
               </ul>
 
               <div class="flex flex-wrap gap-1.5 pt-4 border-t border-slate-800/80">
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Python</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">NLP</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Pandas / NumPy</span>
-                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Feature Engineering</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Python</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">NLP</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Pandas
+                  / NumPy</span>
+                <span
+                  class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">Feature
+                  Engineering</span>
               </div>
             </div>
 
@@ -556,135 +645,199 @@
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
+
             <!-- Project 1: Mandamus -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 to-teal-500"></div>
-              
+
               <div>
                 <div class="flex items-center justify-between gap-2 mb-3">
-                  <span class="text-[11px] font-mono text-sky-400 uppercase tracking-wider">AI Judicial Intelligence</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Apr – Jun 2026</span>
+                  <span class="text-[11px] font-mono text-sky-400 uppercase tracking-wider">AI Judicial
+                    Intelligence</span>
+                  <span
+                    class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Apr
+                    – Jun 2026</span>
                 </div>
 
-                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-sky-300 transition-colors mb-2">Mandamus</h4>
+                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-sky-300 transition-colors mb-2">
+                  Mandamus</h4>
                 <p class="text-xs text-slate-400 font-mono mb-4">RAG • AWS Bedrock • FastAPI • React • LangChain</p>
 
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-                  AI-powered judicial platform addressing court backlog through case summarization, precedent retrieval, draft judgment generation, case scheduling, virtual court sessions, chatbot assistance, and secure anonymous evidence submission. Built scalable backend services using Python, FastAPI, vector databases, and LangChain.
+                  AI-powered judicial platform addressing court backlog through case summarization, precedent retrieval,
+                  draft judgment generation, case scheduling, virtual court sessions, chatbot assistance, and secure
+                  anonymous evidence submission. Built scalable backend services using Python, FastAPI, vector
+                  databases, and LangChain.
                 </p>
               </div>
 
               <div>
                 <div class="flex flex-wrap gap-1.5 mb-6">
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#RAG</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#AWS Bedrock</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#FastAPI</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#VectorDB</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#RAG</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#AWS
+                    Bedrock</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#FastAPI</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#VectorDB</span>
                 </div>
 
-                <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
-                  <span class="flex items-center gap-1 text-sky-400"><i data-lucide="shield" class="w-3.5 h-3.5"></i> Judicial AI</span>
-                  <a href="https://github.com" target="_blank" class="hover:text-sky-300 flex items-center gap-1">GitHub Repo &rarr;</a>
+                <div
+                  class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+                  <span class="flex items-center gap-1 text-sky-400"><i data-lucide="shield" class="w-3.5 h-3.5"></i>
+                    Judicial AI</span>
+                  <a href="https://github.com/KISHORE0709-LEO/Mandamus" target="_blank"
+                    class="hover:text-sky-300 flex items-center gap-1">GitHub Repo &rarr;</a>
                 </div>
               </div>
             </div>
 
             <!-- Project 2: CalmSpace -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-emerald-500"></div>
-              
+
               <div>
                 <div class="flex items-center justify-between gap-2 mb-3">
-                  <span class="text-[11px] font-mono text-emerald-400 uppercase tracking-wider">Adaptive Support for Autism</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-teal-300 border border-slate-700">Apr – Jul 2026</span>
+                  <span class="text-[11px] font-mono text-emerald-400 uppercase tracking-wider">Adaptive Support for
+                    Autism</span>
+                  <span
+                    class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-teal-300 border border-slate-700">Apr
+                    – Jul 2026</span>
                 </div>
 
-                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">CalmSpace</h4>
+                <h4
+                  class="font-heading text-2xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">
+                  CalmSpace</h4>
                 <p class="text-xs text-slate-400 font-mono mb-4">Computer Vision • Sensor Fusion • React • Cloud LLM</p>
 
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-                  Four-role platform for children, doctors, caregivers, and parents enabling remote therapy delivery, real-time meltdown alerts, conversational chatbot, and gamified skills training. Engineered a computer vision and sensor-fusion pipeline combining CNN facial expression recognition with wearable HRV signals.
+                  Four-role platform for children, doctors, caregivers, and parents enabling remote therapy delivery,
+                  real-time meltdown alerts, conversational chatbot, and gamified skills training. Engineered a computer
+                  vision and sensor-fusion pipeline combining CNN facial expression recognition with wearable HRV
+                  signals.
                 </p>
               </div>
 
               <div>
                 <div class="flex flex-wrap gap-1.5 mb-6">
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#ComputerVision</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#SensorFusion</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#CNN</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#HRV Telemetry</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#ComputerVision</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#SensorFusion</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#CNN</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#HRV
+                    Telemetry</span>
                 </div>
 
-                <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
-                  <span class="flex items-center gap-1 text-emerald-400"><i data-lucide="heart-pulse" class="w-3.5 h-3.5"></i> Human-Centered HCI</span>
-                  <a href="https://github.com" target="_blank" class="hover:text-emerald-300 flex items-center gap-1">GitHub Repo &rarr;</a>
+                <div
+                  class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+                  <span class="flex items-center gap-1 text-emerald-400"><i data-lucide="heart-pulse"
+                      class="w-3.5 h-3.5"></i> Human-Centered HCI</span>
+                  <a href="https://github.com/KISHORE0709-LEO/CalmSpace" target="_blank"
+                    class="hover:text-emerald-300 flex items-center gap-1">GitHub Repo &rarr;</a>
                 </div>
               </div>
             </div>
 
             <!-- Project 3: AI Creator Copilot -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 to-blue-600"></div>
-              
+
               <div>
                 <div class="flex items-center justify-between gap-2 mb-3">
-                  <span class="text-[11px] font-mono text-sky-400 uppercase tracking-wider">Serverless Content Studio</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-sky-300 border border-slate-700">Feb – Mar 2026</span>
+                  <span class="text-[11px] font-mono text-sky-400 uppercase tracking-wider">Serverless Content
+                    Studio</span>
+                  <span
+                    class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-sky-300 border border-slate-700">Feb
+                    – Mar 2026</span>
                 </div>
 
-                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-sky-300 transition-colors mb-2">AI Creator Copilot</h4>
+                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-sky-300 transition-colors mb-2">
+                  AI Creator Copilot</h4>
                 <p class="text-xs text-slate-400 font-mono mb-4">AWS Lambda • API Gateway • DynamoDB • Bedrock • S3</p>
 
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-                  AI-powered content studio enabling platform-specific content generation, multilingual support, posting-time optimization, hook generation, and thumbnail creation. Engineered scalable backend services using Python, AWS Lambda, API Gateway, and DynamoDB serverless architecture.
+                  AI-powered content studio enabling platform-specific content generation, multilingual support,
+                  posting-time optimization, hook generation, and thumbnail creation. Engineered scalable backend
+                  services using Python, AWS Lambda, API Gateway, and DynamoDB serverless architecture.
                 </p>
               </div>
 
               <div>
                 <div class="flex flex-wrap gap-1.5 mb-6">
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#AWS Lambda</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#DynamoDB</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Bedrock</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Serverless</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#AWS
+                    Lambda</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#DynamoDB</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Bedrock</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Serverless</span>
                 </div>
 
-                <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
-                  <span class="flex items-center gap-1 text-sky-400"><i data-lucide="cloud" class="w-3.5 h-3.5"></i> Cloud Architecture</span>
-                  <a href="https://github.com" target="_blank" class="hover:text-sky-300 flex items-center gap-1">GitHub Repo &rarr;</a>
+                <div
+                  class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+                  <span class="flex items-center gap-1 text-sky-400"><i data-lucide="cloud" class="w-3.5 h-3.5"></i>
+                    Cloud Architecture</span>
+                  <a href="https://github.com/KISHORE0709-LEO/creator-copilot" target="_blank"
+                    class="hover:text-sky-300 flex items-center gap-1">GitHub Repo &rarr;</a>
                 </div>
               </div>
             </div>
 
             <!-- Project 4: PGConnect -->
-            <div class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
+            <div
+              class="group relative rounded-3xl overflow-hidden glass-card glass-card-hover p-6 sm:p-8 border border-slate-800 flex flex-col justify-between">
               <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-sky-500"></div>
-              
+
               <div>
                 <div class="flex items-center justify-between gap-2 mb-3">
-                  <span class="text-[11px] font-mono text-emerald-400 uppercase tracking-wider">Accommodation Platform</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Oct – Dec 2025</span>
+                  <span class="text-[11px] font-mono text-emerald-400 uppercase tracking-wider">Accommodation
+                    Platform</span>
+                  <span
+                    class="text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Oct
+                    – Dec 2025</span>
                 </div>
 
-                <h4 class="font-heading text-2xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">PGConnect</h4>
+                <h4
+                  class="font-heading text-2xl font-bold text-white group-hover:text-emerald-300 transition-colors mb-2">
+                  PGConnect</h4>
                 <p class="text-xs text-slate-400 font-mono mb-4">Node.js • REST APIs • MySQL • Firebase • Python</p>
 
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-                  Dual-sided accommodation platform connecting students and PG owners, enabling property discovery, verified listings, booking management, and operational digitization. Developed scalable backend services using Node.js, REST APIs, MySQL, and Firebase authentication.
+                  Dual-sided accommodation platform connecting students and PG owners, enabling property discovery,
+                  verified listings, booking management, and operational digitization. Developed scalable backend
+                  services using Node.js, REST APIs, MySQL, and Firebase authentication.
                 </p>
               </div>
 
               <div>
                 <div class="flex flex-wrap gap-1.5 mb-6">
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Node.js</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#MySQL</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Firebase</span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#REST APIs</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Node.js</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#MySQL</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#Firebase</span>
+                  <span
+                    class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-800">#REST
+                    APIs</span>
                 </div>
 
-                <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
-                  <span class="flex items-center gap-1 text-emerald-400"><i data-lucide="layers" class="w-3.5 h-3.5"></i> Full Stack System</span>
-                  <a href="https://github.com" target="_blank" class="hover:text-emerald-300 flex items-center gap-1">GitHub Repo &rarr;</a>
+                <div
+                  class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+                  <span class="flex items-center gap-1 text-emerald-400"><i data-lucide="layers"
+                      class="w-3.5 h-3.5"></i> Full Stack System</span>
+                  <a href="https://github.com/KISHORE0709-LEO/PGConnect-new" target="_blank"
+                    class="hover:text-emerald-300 flex items-center gap-1">GitHub Repo &rarr;</a>
                 </div>
               </div>
             </div>
@@ -698,9 +851,10 @@
     <!-- RESUME SECTION -->
     <section id="resume" class="py-24 relative overflow-hidden bg-slate-950/70 border-t border-slate-800/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-mono mb-4">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-mono mb-4">
             <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
             <span>Curriculum Vitae</span>
           </div>
@@ -708,15 +862,16 @@
             Interactive Resume & <span class="text-gradient-cyan">Credentials</span>
           </h2>
           <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
-            View or download my verified resume detailing my technical engineering background, AWS/GCP certifications, and multi-disciplinary experience.
+            View or download my verified resume detailing my technical engineering background, AWS/GCP certifications,
+            and multi-disciplinary experience.
           </p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
+
           <!-- Left Column: Overview & Skills -->
           <div class="lg:col-span-7 space-y-6">
-            
+
             <div class="glass-card rounded-3xl p-6 sm:p-8 border border-slate-800">
               <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
                 <div>
@@ -725,18 +880,13 @@
                 </div>
 
                 <div class="flex items-center gap-3">
-                  <a
-                    href="assets/resume.pdf?v=4"
-                    download="M_Kishore_Resume.pdf"
-                    class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-xs shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 hover:scale-105 transition-all"
-                  >
+                  <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf"
+                    class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-xs shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 hover:scale-105 transition-all">
                     <i data-lucide="download" class="w-4 h-4"></i> Download PDF
                   </a>
 
-                  <button
-                    onclick="toggleResumeModal(true)"
-                    class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 hover:text-sky-300 font-medium text-xs transition-colors"
-                  >
+                  <button onclick="toggleResumeModal(true)"
+                    class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 hover:text-sky-300 font-medium text-xs transition-colors">
                     <i data-lucide="eye" class="w-4 h-4 text-sky-400"></i> View Fullscreen
                   </button>
                 </div>
@@ -750,7 +900,8 @@
                   </div>
                   <div>
                     <h4 class="text-sm font-bold text-slate-100">BS in Data Science & Applications</h4>
-                    <p class="text-xs text-slate-400">IIT Madras (Indian Institute of Technology Madras) • 2023–2027 (CGPA: 9.0)</p>
+                    <p class="text-xs text-slate-400">IIT Madras (Indian Institute of Technology Madras) • 2023–2027
+                      (CGPA: 9.0)</p>
                   </div>
                 </div>
 
@@ -781,27 +932,36 @@
               <div class="glass-card rounded-2xl p-5 border border-slate-800">
                 <h4 class="text-xs font-mono font-bold text-sky-400 uppercase tracking-wider mb-3">AI & ML</h4>
                 <ul class="space-y-2 text-xs text-slate-300">
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>Python & PyTorch</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>LangChain & RAG</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>Computer Vision & CNN</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>Python &
+                    PyTorch</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>LangChain
+                    & RAG</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span>Computer
+                    Vision & CNN</li>
                 </ul>
               </div>
 
               <div class="glass-card rounded-2xl p-5 border border-slate-800">
                 <h4 class="text-xs font-mono font-bold text-emerald-400 uppercase tracking-wider mb-3">Full Stack</h4>
                 <ul class="space-y-2 text-xs text-slate-300">
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>FastAPI & Node.js</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>React & Tailwind CSS</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>MySQL & Vector DBs</li>
+                  <li class="flex items-center gap-2"><span
+                      class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>FastAPI & Node.js</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>React
+                    & Tailwind CSS</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>MySQL
+                    & Vector DBs</li>
                 </ul>
               </div>
 
               <div class="glass-card rounded-2xl p-5 border border-slate-800">
                 <h4 class="text-xs font-mono font-bold text-teal-400 uppercase tracking-wider mb-3">Cloud & DevOps</h4>
                 <ul class="space-y-2 text-xs text-slate-300">
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>AWS Lambda & Bedrock</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>SonarQube & Static Analysis</li>
-                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>Docker & Azure Repos</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>AWS
+                    Lambda & Bedrock</li>
+                  <li class="flex items-center gap-2"><span
+                      class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>SonarQube & Static Analysis</li>
+                  <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>Docker &
+                    Azure Repos</li>
                 </ul>
               </div>
             </div>
@@ -811,7 +971,8 @@
           <!-- Right Column: PDF Card -->
           <div class="lg:col-span-5">
             <div class="relative group rounded-3xl overflow-hidden glass-card border border-sky-500/30 p-2 shadow-2xl">
-              <div class="p-3 bg-[#090e1a] rounded-t-2xl flex items-center justify-between border-b border-slate-800 text-xs font-mono text-slate-400">
+              <div
+                class="p-3 bg-[#090e1a] rounded-t-2xl flex items-center justify-between border-b border-slate-800 text-xs font-mono text-slate-400">
                 <span class="flex items-center gap-2 text-slate-200">
                   <i data-lucide="file-text" class="w-3.5 h-3.5 text-sky-400"></i> resume_m_kishore.pdf
                 </span>
@@ -819,22 +980,23 @@
               </div>
 
               <div class="relative h-[480px] bg-slate-950 rounded-b-2xl overflow-hidden group/frame">
-                <object
-                  data="assets/resume.pdf?v=4#toolbar=0&navpanes=0"
-                  type="application/pdf"
-                  class="w-full h-full object-cover opacity-90 group-hover/frame:opacity-100 transition-opacity"
-                >
+                <object data="assets/resume.pdf?v=4#toolbar=0&navpanes=0" type="application/pdf"
+                  class="w-full h-full object-cover opacity-90 group-hover/frame:opacity-100 transition-opacity">
                   <iframe src="assets/resume.pdf?v=4" class="w-full h-full border-none">
-                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-slate-900 text-slate-300">
+                    <div
+                      class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-slate-900 text-slate-300">
                       <i data-lucide="file-text" class="w-12 h-12 text-sky-400 mb-3"></i>
                       <p class="text-sm font-medium mb-4">Resume PDF is ready for viewing & download.</p>
-                      <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf" class="px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs">Download Resume PDF</a>
+                      <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf"
+                        class="px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs">Download Resume PDF</a>
                     </div>
                   </iframe>
                 </object>
 
-                <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover/frame:opacity-100 transition-opacity flex items-center justify-center">
-                  <button onclick="toggleResumeModal(true)" class="px-5 py-2.5 rounded-full bg-sky-500 text-slate-950 font-bold text-xs shadow-xl flex items-center gap-2 hover:scale-105 transition-transform">
+                <div
+                  class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover/frame:opacity-100 transition-opacity flex items-center justify-center">
+                  <button onclick="toggleResumeModal(true)"
+                    class="px-5 py-2.5 rounded-full bg-sky-500 text-slate-950 font-bold text-xs shadow-xl flex items-center gap-2 hover:scale-105 transition-transform">
                     <i data-lucide="eye" class="w-4 h-4"></i> Expand Resume Fullscreen
                   </button>
                 </div>
@@ -852,28 +1014,35 @@
   <!-- FOOTER -->
   <footer class="relative bg-[#05070e] border-t border-slate-800/80 pt-16 pb-12 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      
+
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-12 border-b border-slate-800/80">
         <div class="md:col-span-6 space-y-3 text-center md:text-left">
           <div class="inline-flex items-center gap-3">
             <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 p-[1px]">
-              <div class="w-full h-full bg-[#070a12] rounded-[7px] flex items-center justify-center font-heading font-bold text-sky-400 text-xs">MK</div>
+              <div
+                class="w-full h-full bg-[#070a12] rounded-[7px] flex items-center justify-center font-heading font-bold text-sky-400 text-xs">
+                MK</div>
             </div>
             <span class="font-heading font-bold text-lg text-white">M. Kishore</span>
           </div>
           <p class="text-slate-400 text-xs leading-relaxed max-w-md mx-auto md:mx-0">
-            Technically strong, curious, creative, human-centered builder who grows like a polymath across AI, software engineering, and systems design.
+            Technically strong, curious, creative, human-centered builder who grows like a polymath across AI, software
+            engineering, and systems design.
           </p>
         </div>
 
-        <div class="md:col-span-6 flex flex-wrap items-center justify-center md:justify-end gap-6 text-xs text-slate-400 font-mono">
-          <button onclick="toggleContactModal(true)" class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
+        <div
+          class="md:col-span-6 flex flex-wrap items-center justify-center md:justify-end gap-6 text-xs text-slate-400 font-mono">
+          <button onclick="toggleContactModal(true)"
+            class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
             <i data-lucide="mail" class="w-3.5 h-3.5"></i> Email Direct
           </button>
-          <a href="https://github.com" target="_blank" class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
+          <a href="https://github.com" target="_blank"
+            class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
             <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub
           </a>
-          <a href="https://linkedin.com" target="_blank" class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
+          <a href="https://linkedin.com" target="_blank"
+            class="hover:text-sky-400 transition-colors flex items-center gap-1.5">
             <i data-lucide="linkedin" class="w-3.5 h-3.5"></i> LinkedIn
           </a>
         </div>
@@ -891,15 +1060,18 @@
   </footer>
 
   <!-- RESUME FULLSCREEN MODAL -->
-  <div id="resume-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-950/90 backdrop-blur-xl">
-    <div class="relative w-full max-w-5xl h-[85vh] bg-[#070a12] border border-sky-500/40 rounded-3xl overflow-hidden shadow-2xl flex flex-col">
+  <div id="resume-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-slate-950/90 backdrop-blur-xl">
+    <div
+      class="relative w-full max-w-5xl h-[85vh] bg-[#070a12] border border-sky-500/40 rounded-3xl overflow-hidden shadow-2xl flex flex-col">
       <div class="px-6 py-4 bg-[#090e1a] border-b border-slate-800 flex items-center justify-between">
         <div class="flex items-center gap-3">
           <i data-lucide="file-text" class="w-5 h-5 text-sky-400"></i>
           <h3 class="font-heading font-bold text-white text-base">M. Kishore - Curriculum Vitae</h3>
         </div>
         <div class="flex items-center gap-3">
-          <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs hover:bg-sky-400">
+          <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf"
+            class="flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs hover:bg-sky-400">
             <i data-lucide="download" class="w-4 h-4"></i> Download PDF
           </a>
           <button onclick="toggleResumeModal(false)" class="p-2 rounded-xl bg-slate-800 text-slate-300">
@@ -914,9 +1086,11 @@
   </div>
 
   <!-- CONTACT MODAL -->
-  <div id="contact-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xl">
+  <div id="contact-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-xl">
     <div class="relative w-full max-w-lg bg-[#0d1424] border border-sky-500/40 rounded-3xl p-6 sm:p-8 shadow-2xl">
-      <button onclick="toggleContactModal(false)" class="absolute top-4 right-4 p-2 rounded-xl bg-slate-800 text-slate-300">
+      <button onclick="toggleContactModal(false)"
+        class="absolute top-4 right-4 p-2 rounded-xl bg-slate-800 text-slate-300">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
 
@@ -933,20 +1107,27 @@
 
         <div>
           <label class="block text-xs font-mono text-slate-300 mb-1">Your Name</label>
-          <input type="text" required class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400" placeholder="e.g. Founder, Recruiter, Engineer" />
+          <input type="text" required
+            class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400"
+            placeholder="e.g. Founder, Recruiter, Engineer" />
         </div>
 
         <div>
           <label class="block text-xs font-mono text-slate-300 mb-1">Email Address</label>
-          <input type="email" required class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400" placeholder="you@domain.com" />
+          <input type="email" required
+            class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400"
+            placeholder="you@domain.com" />
         </div>
 
         <div>
           <label class="block text-xs font-mono text-slate-300 mb-1">Message</label>
-          <textarea rows="4" required class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400 resize-none" placeholder="Let's build something extraordinary together..."></textarea>
+          <textarea rows="4" required
+            class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-sky-400 resize-none"
+            placeholder="Let's build something extraordinary together..."></textarea>
         </div>
 
-        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-xl flex items-center justify-center gap-2">
+        <button type="submit"
+          class="w-full py-3 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-sm shadow-xl flex items-center justify-center gap-2">
           <i data-lucide="send" class="w-4 h-4"></i> Transmit Message
         </button>
       </form>
@@ -1145,4 +1326,5 @@
     drawCanvas();
   </script>
 </body>
+
 </html>
