@@ -1,0 +1,10 @@
+# Node modules & build artifacts
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+
+# EXPLICITLY ALLOW ASSETS FOR VERCEL DEPLOYMENT
+!public/assets/
+!assets/

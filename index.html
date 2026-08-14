@@ -274,7 +274,7 @@
           <div class="px-5 py-3 bg-[#090e1a] border-b border-slate-800 flex items-center justify-between font-mono text-xs text-slate-400">
             <div class="flex items-center gap-2">
               <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span class="text-slate-200 font-medium">intro_video_m_kishore.mp4</span>
+              <span class="text-slate-200 font-medium">WIN_20260814_19_55_38_Pro.mp4</span>
             </div>
             <div class="flex items-center gap-4 text-[11px]">
               <span class="text-sky-400">1080p // 60 FPS</span>
@@ -286,11 +286,14 @@
           <div class="relative aspect-video bg-black flex items-center justify-center overflow-hidden">
             <video
               id="intro-video"
-              src="assets/intro.mp4"
               playsinline
               poster="assets/M_KISHORE.png"
               class="w-full h-full object-cover"
-            ></video>
+            >
+              <source src="assets/WIN_20260814_19_55_38_Pro.mp4" type="video/mp4" />
+              <source src="assets/intro.mp4" type="video/mp4" />
+              <source src="public/assets/WIN_20260814_19_55_38_Pro.mp4" type="video/mp4" />
+            </video>
 
             <!-- Play Overlay -->
             <div id="video-play-overlay" onclick="toggleVideoPlay()" class="absolute inset-0 bg-slate-950/50 backdrop-blur-[2px] flex flex-col items-center justify-center gap-4 cursor-pointer transition-opacity">
@@ -723,7 +726,7 @@
 
                 <div class="flex items-center gap-3">
                   <a
-                    href="assets/resume.pdf?v=3"
+                    href="assets/resume.pdf?v=4"
                     download="M_Kishore_Resume.pdf"
                     class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-emerald-600 text-white font-medium text-xs shadow-lg shadow-sky-500/25 hover:shadow-sky-500/40 hover:scale-105 transition-all"
                   >
@@ -817,15 +820,15 @@
 
               <div class="relative h-[480px] bg-slate-950 rounded-b-2xl overflow-hidden group/frame">
                 <object
-                  data="assets/resume.pdf?v=3#toolbar=0&navpanes=0"
+                  data="assets/resume.pdf?v=4#toolbar=0&navpanes=0"
                   type="application/pdf"
                   class="w-full h-full object-cover opacity-90 group-hover/frame:opacity-100 transition-opacity"
                 >
-                  <iframe src="assets/resume.pdf?v=3" class="w-full h-full border-none">
+                  <iframe src="assets/resume.pdf?v=4" class="w-full h-full border-none">
                     <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-slate-900 text-slate-300">
                       <i data-lucide="file-text" class="w-12 h-12 text-sky-400 mb-3"></i>
                       <p class="text-sm font-medium mb-4">Resume PDF is ready for viewing & download.</p>
-                      <a href="assets/resume.pdf?v=3" download="M_Kishore_Resume.pdf" class="px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs">Download Resume PDF</a>
+                      <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf" class="px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs">Download Resume PDF</a>
                     </div>
                   </iframe>
                 </object>
@@ -896,7 +899,7 @@
           <h3 class="font-heading font-bold text-white text-base">M. Kishore - Curriculum Vitae</h3>
         </div>
         <div class="flex items-center gap-3">
-          <a href="assets/resume.pdf?v=3" download="M_Kishore_Resume.pdf" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs hover:bg-sky-400">
+          <a href="assets/resume.pdf?v=4" download="M_Kishore_Resume.pdf" class="flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold text-xs hover:bg-sky-400">
             <i data-lucide="download" class="w-4 h-4"></i> Download PDF
           </a>
           <button onclick="toggleResumeModal(false)" class="p-2 rounded-xl bg-slate-800 text-slate-300">
@@ -905,7 +908,7 @@
         </div>
       </div>
       <div class="flex-1 bg-slate-900 overflow-hidden">
-        <iframe src="assets/resume.pdf?v=3" class="w-full h-full border-none"></iframe>
+        <iframe src="assets/resume.pdf?v=4" class="w-full h-full border-none"></iframe>
       </div>
     </div>
   </div>
