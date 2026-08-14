@@ -186,24 +186,21 @@
               </div>
 
               <div
-                class="relative p-1.5 rounded-3xl bg-gradient-to-b from-sky-500/40 via-slate-800 to-emerald-600/40 border border-slate-700/60 shadow-2xl">
-                <!-- User Photo -->
+                class="relative p-2 rounded-3xl bg-gradient-to-b from-sky-500/40 via-slate-800 to-emerald-600/40 border border-slate-700/60 shadow-2xl">
+                <!-- User Photo Container - Exact 413x531 Aspect Ratio so FULL photo shows without cropping -->
                 <div
-                  class="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-[22px] overflow-hidden bg-slate-950 border border-slate-800">
+                  class="relative w-72 sm:w-80 md:w-84 aspect-[413/531] rounded-[20px] overflow-hidden bg-[#070a12] border border-slate-800 flex flex-col justify-between">
                   <img src="assets/M_KISHORE.png" alt="M. Kishore - Polymath Builder"
-                    class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                    class="w-full h-full object-contain object-center transition-transform duration-700 group-hover:scale-[1.02]"
                     onerror="this.onerror=null; this.src='assets/photo.jpg';" />
+                  
+                  <!-- Cyber Badge Overlay at bottom -->
                   <div
-                    class="absolute inset-0 bg-gradient-to-t from-[#070a12] via-transparent to-transparent opacity-50">
-                  </div>
-
-                  <!-- Cyber Badge overlay -->
-                  <div
-                    class="absolute bottom-3 left-3 right-3 p-2.5 rounded-xl bg-[#070a12]/90 border border-sky-500/30 backdrop-blur-md flex items-center justify-between text-xs font-mono">
-                    <span class="text-sky-400 flex items-center gap-1.5">
+                    class="absolute bottom-2 left-2 right-2 p-2 rounded-xl bg-[#070a12]/85 border border-sky-500/30 backdrop-blur-md flex items-center justify-between text-xs font-mono shadow-lg">
+                    <span class="text-sky-400 flex items-center gap-1.5 font-semibold">
                       <i data-lucide="terminal" class="w-3.5 h-3.5"></i> M. Kishore
                     </span>
-                    <span class="text-slate-400 text-[10px]">IITM BS & NMIT</span>
+                    <span class="text-emerald-400 text-[10px] font-bold">IITM BS & NMIT</span>
                   </div>
                 </div>
               </div>
